@@ -55,7 +55,7 @@
     "alphabetize-object-keys": "^3.0.0",
     "babel-eslint": "^10.0.3",
     "babel-loader": "^8.0.6",
-    "chalk": "^2.4.2",
+    "chalk": "^6.0.0",
     "commander": "^3.0.0",
     "copy-dir": "^1.2.0",
     "css-loader": "^3.2.0",
